@@ -24,3 +24,27 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Custom scrollbar used in chat pages */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #a5b4fc transparent; /* indigo-300 */
+}
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #a5b4fc; /* indigo-300 */
+  border-radius: 9999px;
+  border: 2px solid transparent;
+}
+.dark .custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #818cf8; /* indigo-400 */
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #6366f1; /* indigo-500 */
+}
